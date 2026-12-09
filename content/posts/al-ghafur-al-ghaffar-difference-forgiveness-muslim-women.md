@@ -1,10 +1,11 @@
 ---
 title: "Al-Ghafur vs. Al-Ghaffar: The Difference Between Forgiveness and Forgiving Over and Over"
-date: "2026-07-30"
+date: "2026-12-09"
 updated_date: "2026-12-09"
 original_url: "/blog/al-ghafur-al-ghaffar-difference-forgiveness-muslim-women"
 slug: "al-ghafur-al-ghaffar-difference-forgiveness-muslim-women"
 source: "feed.atom backup"
+cover: "/al-ghafur-al-ghaffar-cover.png"
 ---
 
 *✦ Asma-ul-Husna Series · Al-Ghafur & Al-Ghaffar*
