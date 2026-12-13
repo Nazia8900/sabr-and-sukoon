@@ -134,11 +134,12 @@ The heaviness did not vanish in a moment. But for the first time in a long while
 
 **Related Posts:**
 
+
 - [An-Nur: When You Feel Unseen](/blog/an-nur-feeling-unseen-muslim-women)
-- [Al-Kawthar: Abundance in What Feels Bare](/blog/al-kawthar-abundance-muslim-women)
+- [Called "Cut Off" vs. Given Abundance: The Story Behind Surah Al-Kawthar](/blog/surah-al-kawthar-fazail-meaning)
+- [Grudges vs. Al-Ghaffar: Why Holding On Hurts You More Than Them](/blog/forgiveness-in-islam-al-ghaffar-peace)
 - [Impatience vs As-Sabur: Why Your Dua Isn't Being Ignored](/blog/as-sabur-impatience-dua-muslim-women)
 - [💎 Explore the Full Asma-ul-Husna for the Anxious Heart Series](/blog?q=Asma-ul-Husna)
-
 This post is part of our Asma-ul-Husna for the Anxious Heart series.
 
 💛 Sister, is there a sin or a habit you keep returning to Allah about? What has helped you keep turning back without losing hope? Tell me in the comments — I read every single one.
