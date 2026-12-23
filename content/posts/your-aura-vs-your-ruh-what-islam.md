@@ -1,10 +1,11 @@
 ---
-title: "Your \"Aura\" vs. Your Ruh: What Islam Actually Says"
+title: "Your “Aura” vs. Your Ruh: What Islam Actually Says"
 date: "2026-08-03"
-updated_date: "2026-08-05"
+updated_date: "2026-12-23"
 original_url: "/blog/your-aura-vs-your-ruh-what-islam"
 slug: "your-aura-vs-your-ruh-what-islam"
 source: "feed.atom backup"
+cover: "/aura-vs-ruh-cover.png"
 ---
 
 *✦ Islamic Wellness · Ruh*
@@ -17,13 +18,13 @@ You may have seen it: an image of someone sitting in prayer, a glowing halo of t
 
 ## Where the "Aura" Concept Actually Comes From
 
-The idea of a visible, photographable "human energy field" traces back to Theosophy, a 19th-century mystical movement founded by Helena Blavatsky, who described a seven-layered aura surrounding all living things, drawn loosely from her own interpretation of Eastern mysticism.
+The idea of a visible, photographable "human energy field" was popularised by Theosophy, a 19th-century mystical movement associated with Helena Blavatsky, which taught that living things are surrounded by layered "auras." It came from a different spiritual tradition, not from the Qur'an or the Sunnah.
 
-The photographic "evidence" often cited — Kirlian photography — was investigated by physicists and found to be an ordinary electrical discharge effect, influenced by moisture and voltage on the photographic plate, not a picture of any life-force or energy field. Researchers have found no reliable link between these images and a person's health, emotions, or spiritual state. It is, by the assessment of mainstream science, a pseudoscience.
+The photographic "evidence" often cited — Kirlian photography — was investigated by physicists and found to be an ordinary electrical discharge effect, influenced by moisture and voltage on the photographic plate, not a picture of any life-force or energy field. Researchers have found no reliable link between these images and a person's health, emotions, or spiritual state. It is widely regarded as pseudoscience when used to make claims about auras.
 
 > ### 🔬 What the Research Actually Found
 >
-> Studies examining Kirlian photography have consistently traced the glowing images to corona discharge — a well-understood electrical phenomenon affected by moisture and applied voltage — rather than any biological energy field. Claims that the images reveal health, emotional states, or the moment of death have not held up under controlled testing.
+> Studies examining Kirlian photography have traced the glowing images to corona discharge — a well-understood electrical phenomenon affected by moisture and applied voltage — rather than any biological energy field. A 1976 study published in *Science* (Pehek, Kyler & Faust) found that the images change with physical conditions such as moisture. Claims that the images reveal health, emotional states, or the moment of death have not held up under controlled testing.
 
 ## What Islam Actually Teaches About the Ruh
 
@@ -35,7 +36,7 @@ Islam does teach that there is something beyond the physical body — the Ruh, t
 >
 > — Surah Al-Isra 17:85
 
-Notice what this ayah does. It doesn't deny the Ruh exists. It doesn't offer a diagram, a color chart, or a photographable field. It places the Ruh firmly in the category of ghayb — the unseen — knowledge of which belongs to Allah, not to a camera, a gadget, or a self-declared expert.
+Notice what this ayah does. It doesn't deny the Ruh exists. It doesn't offer a diagram, a color chart, or a photographable field. It places the Ruh firmly in the category of ghayb — the unseen — knowledge of which belongs to Allah, not to a camera, a gadget, or a self-declared expert. The Qur'an says this about the unseen in general: *"Say, none in the heavens and earth knows the unseen except Allah"* (Surah An-Naml 27:65).
 
 ## Why the Mixing Matters
 
@@ -55,9 +56,8 @@ There's something quietly reassuring in Surah Al-Isra 17:85, if you sit with it.
 
 ## References
 
-- Surah Al-Isra 17:85
-- UT Physics Department — analysis of Kirlian photography and aura claims
-- The Skeptic's Dictionary — entry on Kirlian photography and bioelectrography
+- Surah Al-Isra 17:85; Surah An-Naml 27:65
+- Pehek, J. O., Kyler, H. J., & Faust, D. L. (1976). Image modulation in corona discharge photography. *Science*, 194(4262), 263–270.
 
 ---
 
@@ -65,8 +65,9 @@ There's something quietly reassuring in Surah Al-Isra 17:85, if you sit with it.
 
 > **Related Posts:**
 >
-> - [Explore the Full Quranic Ayah & Surah Reflections Series](/p/quranic-ayah-surah-reflections.html)
-> - [The Anatomy of Sujood: What Science Confirms About Salah's Physical Benefits](/blog/physical-benefits-of-salah-sujood-science)
+> - [The Anatomy of Sujood: What Science Confirms About Salah's Physical Benefits](/blog/the-anatomy-of-sujood)
+> - [The Second Brain in Your Belly: What Islam Taught 1,400 Years Before Science Caught Up](/blog/the-second-brain-in-your-belly-islam-science)
+> - [Temporary Fixes vs. The Qur'an: Where Real Peace Actually Comes From](/blog/temporary-fixes-vs-quran-real-peace)
 
 **🏷️ Topic Tags:**
 [Islamic Wellness](/topics/islamic-wellness)
