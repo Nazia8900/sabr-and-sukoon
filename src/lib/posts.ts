@@ -19,6 +19,8 @@ import { join } from "node:path";
 import { marked } from "marked";
 import sanitizeHtml from "sanitize-html";
 import { slugifyLabel } from "./slug";
+import { buildExcerpt, cleanStoredExcerpt } from "./excerpt";
+import { pickCover } from "./cover";
 import { listStoredPosts, getStoredPost, type PostRecord } from "./content-store";
 
 const POSTS_DIR = join(process.cwd(), "content", "posts");
@@ -207,24 +209,6 @@ function parseFrontmatter(raw: string): { data: Record<string, string>; body: st
   return { data, body: m[2] };
 }
 
-function excerptFrom(html: string, len = 155): string {
-  const text = html
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&[a-z0-9#]+;/gi, " ")
-    .replace(/[\p{Extended_Pictographic}\u2726\uFE0F]/gu, "")
-    .replace(/\s+/g, " ")
-    .trim();
-  // Prefer the article's own "In Short" summary when it has one.
-  const short = text.match(/In Short:\s*(.+?)(?:\s{2,}|$)/);
-  let t = short ? short[1] : text.replace(/^[A-Za-z' &]+ · [A-Za-z' &]+\s+/, "").replace(/^Content Integrity:[^.]*\.[^.]*\.\s*/, "");
-  t = t.trim();
-  if (t.length <= len) return t;
-  const cut = t.slice(0, len);
-  const sentenceEnd = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.lastIndexOf("! "));
-  if (sentenceEnd > 80) return cut.slice(0, sentenceEnd + 1);
-  return cut.replace(/\s+\S*$/, "") + "…";
-}
-
 function loadFile(file: string): Post | null {
   const full = join(POSTS_DIR, file);
   const raw = readFileSync(full, "utf8");
@@ -236,12 +220,12 @@ function loadFile(file: string): Post | null {
     return {
       slug: j.slug || file.replace(/\.json$/, ""),
       title: j.title || "Untitled",
-      excerpt: j.excerpt || excerptFrom(html),
+      excerpt: buildExcerpt(j.excerpt, html),
       author: j.author || "Nazia Firdous",
       publishedAt: j.publishedAt || null,
       updatedAt: j.updatedAt || j.publishedAt || null,
       categories: j.categories || [],
-      cover: j.cover || null,
+      cover: pickCover(j.cover, html),
       contentHtml: html,
       readingMinutes: Math.max(1, Math.round(wordCount(html) / 200)),
       status: j.status || "published",
@@ -257,7 +241,7 @@ function loadFile(file: string): Post | null {
     return {
       slug: data.slug || file.replace(/\.mdx?$/, ""),
       title: data.title || "Untitled",
-      excerpt: data.excerpt || excerptFrom(html),
+      excerpt: buildExcerpt(data.excerpt, html),
       author: data.author || "Nazia Firdous",
       publishedAt: data.publishedAt || data.date || null,
       updatedAt: data.updatedAt || data.publishedAt || data.date || null,
@@ -326,7 +310,7 @@ function recordToPost(record: PostRecord): Post {
   return {
     slug: record.slug,
     title: record.title || "Untitled",
-    excerpt: record.excerpt || excerptFrom(html),
+    excerpt: buildExcerpt(record.excerpt, html),
     author: record.author || "Nazia Firdous",
     publishedAt: record.publishedAt,
     updatedAt: record.updatedAt || record.publishedAt,
@@ -382,13 +366,13 @@ export async function getAllPostMeta(): Promise<PostMeta[]> {
       .map((r) => ({
         slug: r.slug,
         title: r.title || "Untitled",
-        excerpt: r.excerpt || "",
+        excerpt: cleanStoredExcerpt(r.excerpt || ""),
         author: r.author || "Nazia Firdous",
         publishedAt: r.publishedAt,
         updatedAt: r.updatedAt || r.publishedAt,
         categories: r.categories || [],
         cover: r.cover || null,
-        readingMinutes: 1,
+        readingMinutes: r.readingMinutes ?? 1,
         status: r.status,
         source: r.source || "editor",
         oldPath: null,

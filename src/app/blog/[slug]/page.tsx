@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getAllPostSlugs, getPost, getRelatedPosts, slugifyLabel } from "@/lib/posts";
+import { displayLabel } from "@/lib/slug";
 import { postMetadata, articleLd, breadcrumbLd } from "@/lib/seo";
 import { formatDate } from "@/lib/format";
 import JsonLd from "@/components/JsonLd";
@@ -137,7 +138,7 @@ export default async function PostPage({
               href={`/topics/${slugifyLabel(post.categories[0])}`}
               className="text-sm font-semibold uppercase tracking-wide text-emerald-600 hover:text-emerald-800"
             >
-              {post.categories[0]}
+              {displayLabel(post.categories[0])}
             </Link>
           )}
           <h1 className="mt-3 font-serif text-3xl font-semibold leading-tight text-emerald-900 sm:text-4xl">
@@ -195,7 +196,7 @@ export default async function PostPage({
                     href={`/topics/${slugifyLabel(c)}`}
                     className="rounded-full bg-cream-100 px-3 py-1 text-xs font-medium text-emerald-700 hover:bg-emerald-100"
                   >
-                    #{c}
+                    #{displayLabel(c)}
                   </Link>
                 ))}
               </div>

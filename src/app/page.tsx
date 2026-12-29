@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getAllPostMeta } from "@/lib/posts";
 import { slugifyLabel } from "@/lib/posts";
+import { displayLabel } from "@/lib/slug";
 import PostCard from "@/components/PostCard";
 import Chip from "@/components/Chip";
 import NewsletterForm from "@/components/NewsletterForm";
@@ -89,7 +90,7 @@ export default async function HomePage() {
                   href={`/topics/${slugifyLabel(hero.categories[0])}`}
                   className="mt-2 text-sm font-medium text-emerald-600 hover:text-emerald-800"
                 >
-                  {hero.categories[0]}
+                  {displayLabel(hero.categories[0])}
                 </Link>
               )}
               <h2 className="mt-2 font-serif text-3xl font-semibold leading-tight text-emerald-900">
@@ -98,7 +99,9 @@ export default async function HomePage() {
                 </Link>
               </h2>
               <p className="mt-3 leading-relaxed text-ink-500">{hero.excerpt}</p>
-              <p className="mt-4 text-sm text-ink-400">{formatDate(hero.publishedAt)}</p>
+              <p className="mt-4 text-sm text-ink-400">
+                {formatDate(hero.publishedAt)} · {hero.readingMinutes} min read
+              </p>
               <Link
                 href={`/blog/${hero.slug}`}
                 className="mt-5 inline-flex w-fit items-center gap-1 text-sm font-semibold text-emerald-700 hover:gap-2"

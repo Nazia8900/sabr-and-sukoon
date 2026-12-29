@@ -2,7 +2,7 @@ import "server-only";
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { getAllPostMeta } from "./posts";
-import { slugifyLabel, cleanLabel } from "./slug";
+import { slugifyLabel, displayLabel } from "./slug";
 
 export type Topic = { slug: string; name: string; count: number };
 
@@ -17,7 +17,7 @@ export async function getAllTopics(): Promise<Topic[]> {
       if (!slug) continue; // skip labels that produce an empty slug (e.g. non-latin)
       const cur = counts.get(slug);
       if (cur) cur.count++;
-      else counts.set(slug, { slug, name: cleanLabel(label), count: 1 });
+      else counts.set(slug, { slug, name: displayLabel(label), count: 1 });
     }
   }
   return [...counts.values()].sort(

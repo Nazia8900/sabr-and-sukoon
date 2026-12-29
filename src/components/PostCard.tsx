@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { PostMeta } from "@/lib/posts";
-import { slugifyLabel } from "@/lib/slug";
+import { slugifyLabel, displayLabel } from "@/lib/slug";
 import { formatDate } from "@/lib/format";
 import Chip from "@/components/Chip";
 
@@ -49,7 +49,7 @@ export default function PostCard({
         {category && (
           <div className="relative z-10 mb-3">
             <Chip intent="gold" size="sm" href={`/topics/${slugifyLabel(category)}`}>
-              {category}
+              {displayLabel(category)}
             </Chip>
           </div>
         )}
