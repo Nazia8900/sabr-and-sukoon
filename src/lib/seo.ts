@@ -43,7 +43,6 @@ export function baseMetadata(): Metadata {
       googleBot: { index: true, follow: true, "max-image-preview": "large" },
     },
     icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
-    category: "health",
   };
 }
 

@@ -42,6 +42,8 @@ export type PostRecord = {
   format: "markdown" | "html";
   body: string;
   source: string;
+  /** Estimated at save time (list views do not load the body). */
+  readingMinutes?: number;
 };
 
 /** Metadata only — what list views need, without shipping every post body. */
@@ -167,7 +169,9 @@ export async function getStoredPost(slug: string): Promise<PostRecord | null> {
 }
 
 /** Create or replace a post, keeping the index in step. */
-export async function saveStoredPost(record: PostRecord): Promise<void> {
+export async function saveStoredPost(input: PostRecord): Promise<void> {
+  const words = (input.body || "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+  const record: PostRecord = { ...input, readingMinutes: Math.max(1, Math.round(words / 200)) };
   if (blobEnabled) {
     await blobPut(`${PREFIX}${record.slug}.json`, record);
     const { body: _b, ...meta } = record;

@@ -8,7 +8,7 @@ export default function Footer({ topics }: { topics?: { name: string; slug: stri
   const footerTopics = site.featuredTopics.length ? site.featuredTopics : topics ?? [];
   return (
     <footer className="mt-20 border-t border-cream-200 bg-emerald-900 text-cream-100">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-5">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5">
             <Logo className="h-10 w-10" />
@@ -54,7 +54,7 @@ export default function Footer({ topics }: { topics?: { name: string; slug: stri
 
         <div>
           <h4 className="font-serif text-sm font-semibold tracking-wide text-cream-50">
-            {footerTopics.length ? "Popular Topics" : "Legal"}
+            Popular Topics
           </h4>
           <ul className="mt-3 space-y-2 text-sm text-emerald-100/80">
             {footerTopics.slice(0, 6).map((t) => (
@@ -64,16 +64,22 @@ export default function Footer({ topics }: { topics?: { name: string; slug: stri
                 </Link>
               </li>
             ))}
-            {footerTopics.length ? (
-              <li>
-                <Link
-                  href="/topics"
-                  className="font-medium text-gold-300 hover:text-gold-400"
-                >
-                  View all topics →
-                </Link>
-              </li>
-            ) : null}
+            <li>
+              <Link
+                href="/topics"
+                className="font-medium text-gold-300 hover:text-gold-400"
+              >
+                View all topics →
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="font-serif text-sm font-semibold tracking-wide text-cream-50">
+            Legal
+          </h4>
+          <ul className="mt-3 space-y-2 text-sm text-emerald-100/80">
             <li>
               <Link href="/privacy-policy" className="hover:text-gold-300">
                 Privacy Policy
