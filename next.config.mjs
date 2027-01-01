@@ -31,6 +31,9 @@ const nextConfig = {
   async redirects() {
     return [
       ...bloggerRedirects(),
+      // Catch-all for any other old Blogger post URL (/2026/08/some-slug.html).
+      // Explicit entries in redirects.json above take precedence (first match wins).
+      { source: "/:year(\\d{4})/:month(\\d{2})/:slug.html", destination: "/blog/:slug", permanent: true },
       // Search now lives on the Articles page (query string is forwarded automatically)
       { source: "/search", destination: "/blog", permanent: true },
       // Old Blogger system paths
