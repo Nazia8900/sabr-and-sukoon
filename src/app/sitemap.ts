@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPostMeta } from "@/lib/posts";
-import { getAllTopics } from "@/lib/topics";
+import { getAllTopics, INDEXABLE_TOPIC_MIN } from "@/lib/topics";
 import { site } from "@/lib/site";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -28,7 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   const topics: MetadataRoute.Sitemap = (await getAllTopics())
-    .filter((t) => t.count >= 2)
+    .filter((t) => t.count >= INDEXABLE_TOPIC_MIN)
     .map((t) => ({
       url: `${base}/topics/${t.slug}`,
       lastModified: now,

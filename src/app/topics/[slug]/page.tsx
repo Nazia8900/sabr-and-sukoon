@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getPostsByCategorySlug } from "@/lib/posts";
-import { getAllTopics, getTopic, getSubstantialTopics } from "@/lib/topics";
+import { getAllTopics, getTopic, getSubstantialTopics, INDEXABLE_TOPIC_MIN } from "@/lib/topics";
 import PostCard from "@/components/PostCard";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbLd } from "@/lib/seo";
@@ -29,11 +29,16 @@ export async function generateMetadata({
   // explicitly non-indexable rather than let a soft 404 into the search index.
   if (!topic)
     return { title: "Topic not found", robots: { index: false, follow: false } };
-  return pageMetadata({
+  const meta = pageMetadata({
     title: `${topic.name}`,
     description: `${topic.count} articles on ${topic.name} from ${site.name}.`,
     path: `/topics/${topic.slug}`,
   });
+  // Thin tag pages: keep them usable for visitors, but out of the index.
+  if (topic.count < INDEXABLE_TOPIC_MIN) {
+    return { ...meta, robots: { index: false, follow: true } };
+  }
+  return meta;
 }
 
 export default async function TopicPage({

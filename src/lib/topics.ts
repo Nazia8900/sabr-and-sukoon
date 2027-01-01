@@ -6,6 +6,13 @@ import { slugifyLabel, displayLabel } from "./slug";
 
 export type Topic = { slug: string; name: string; count: number };
 
+/**
+ * Topic pages with fewer posts than this stay reachable for visitors but are
+ * kept out of the sitemap and marked noindex, so search engines spend their
+ * crawl budget on articles instead of thin tag pages.
+ */
+export const INDEXABLE_TOPIC_MIN = 5;
+
 const FILE = join(process.cwd(), "content", "categories.json");
 
 /** All topics (labels), recomputed from posts so it stays accurate as posts change. */
