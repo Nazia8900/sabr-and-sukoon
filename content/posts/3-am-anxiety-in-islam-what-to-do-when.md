@@ -22,7 +22,7 @@ You stare at the ceiling. You check your phone. You stare again.
 
 If this is you — you are not alone. And you are not broken.
 
-Nearly 40% of adults worldwide experience significant nighttime anxiety — racing thoughts, worry spirals, and sleeplessness that no amount of exhaustion can fix. According to the American Psychological Association, nighttime is when the brain's default mode network — the region responsible for rumination and worry — becomes most active.
+Nearly 40% of adults worldwide experience significant nighttime anxiety — racing thoughts, worry spirals, and sleeplessness that no amount of exhaustion can fix. Some research suggests that nighttime is when the brain's default mode network — the region responsible for rumination and worry — becomes most active.
 
 ***But Islam knew something about 3 AM long before neuroscience did.***
 
@@ -46,7 +46,7 @@ Your **3 AM** is not a crisis. It is an invitation.
 
 Understanding anxiety at night Islam requires understanding what actually happens neurologically during nighttime wakefulness.
 
-Research from Harvard Medical School confirms that between 2 AM and 4 AM:
+Some research suggests that between 2 AM and 4 AM:
 
 - Cortisol — the stress hormone — is at its daily lowest, but begins rising
 - The amygdala — the brain's fear centre — becomes hyperactive
@@ -131,7 +131,7 @@ Research on repetitive sacred phrases confirms they measurably reduce amygdala a
 
 ### 5. Write Down the Worry — Then Give It to Allah
 
-Research from the **University of Chicago** confirms that writing down worries before sleep reduces nighttime anxiety significantly — because it transfers the concern from active working memory to external storage, allowing the brain to "let go."
+Some research suggests that writing down worries before sleep reduces nighttime anxiety significantly — because it transfers the concern from active working memory to external storage, allowing the brain to "let go."
 
 Islam adds a spiritual dimension: after writing your worry — fold the paper. Say: "Ya Allah — this is Yours. I cannot carry it. You can."
 
