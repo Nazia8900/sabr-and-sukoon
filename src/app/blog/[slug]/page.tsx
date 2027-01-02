@@ -150,6 +150,9 @@ export default async function PostPage({
             </Link>
             <span>·</span>
             <time dateTime={post.publishedAt || undefined}>{formatDate(post.publishedAt)}</time>
+            {post.updatedAt && formatDate(post.updatedAt) !== formatDate(post.publishedAt) && (
+              <span>Updated {formatDate(post.updatedAt)}</span>
+            )}
             <span>·</span>
             <span>{post.readingMinutes} min read</span>
           </div>
