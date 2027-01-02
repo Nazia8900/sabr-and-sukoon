@@ -1,5 +1,5 @@
 ---
-title: "Catastrophizing Vs.Al-Hafiz: Why Worrying About Everyone You Love Doesn't Protect Them"
+title: "Catastrophizing vs. Al-Hafiz: Why Worrying About Everyone You Love Doesn't Protect Them"
 date: "2026-08-06"
 updated_date: "2026-08-13"
 original_url: "/blog/al-hafiz-anxiety-safety-loved-ones-muslim-women"
